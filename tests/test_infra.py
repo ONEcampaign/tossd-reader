@@ -86,11 +86,10 @@ def test_schema_hash_matches_the_published_literal() -> None:
     """schema.csv's exact bytes are published as a hash in the documentation.
 
     Every byte of the file feeds `_export._schema_hash`, whose value each
-    export manifest carries and four documentation pages quote literally.
+    export manifest carries and two documentation pages quote literally.
     That includes the `nullable` column, which no code reads. Changing
     schema.csv means updating this literal alongside
-    docs/about/reproducibility.md, docs/how-to/reconcile-a-figure.md,
-    docs/tutorials/reproducible-extract.md, and docs/reference/export.md.
+    docs/how-to/reconcile-a-figure.md and docs/reference/export.md.
     """
     assert (
         _export._schema_hash()

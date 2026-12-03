@@ -96,5 +96,5 @@ Two figures agree once every `reconcile()` entry lines up (unit, price basis, ag
 ## See also
 
 - [About the amount columns](../about/amounts.md) for commitment versus disbursement definitions and price adjustments.
-- [Reproducibility and vintages](../about/reproducibility.md) for tracking data revisions using HTTP ETags.
+- [Reproducibility, offline use, and cache](../index.md#reproducibility-offline-use-and-cache) for tracking data revisions using HTTP ETags.
 - [Verbs](../reference/verbs.md#reconcile-in-practice) for `reconcile()`'s full entry list and `get_provenance()`'s deep-copy and attrs-survival details.
