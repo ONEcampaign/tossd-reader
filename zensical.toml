@@ -9,7 +9,6 @@ nav = [
   "index.md",
   { "Get started" = [
     { "Your first analysis" = "tutorials/first-analysis.md" },
-    { "A reproducible extract" = "tutorials/reproducible-extract.md" },
   ] },
   { "How-to guides" = [
     { "Look up provider and recipient codes" = "how-to/look-up-codes.md" },
@@ -24,8 +23,6 @@ nav = [
     { "Measure Pillar II expenditures in the provider country" = "how-to/provider-costs.md" },
     { "Join TOSSD to other country datasets" = "how-to/join-other-datasets.md" },
     { "Check a figure against published totals" = "how-to/reconcile-a-figure.md" },
-    { "Read published columns unchanged" = "how-to/read-published-columns.md" },
-    { "Work offline and manage the cache" = "how-to/work-offline.md" },
   ] },
   { "Reference" = [
     { "Query" = "reference/query.md" },
@@ -39,7 +36,6 @@ nav = [
     { "Pillars and aggregate rows" = "about/pillars-and-aggregates.md" },
     { "The amount columns" = "about/amounts.md" },
     { "Why TOSSD totals rise" = "about/comparability.md" },
-    { "Reproducibility and the cache" = "about/reproducibility.md" },
   ] },
 ]
 

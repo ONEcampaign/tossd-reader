@@ -29,6 +29,8 @@ Name: usd_disbursement, dtype: float64
 
 Python 3.12 or newer.
 
+`tossd-reader` is not on PyPI. Install it from GitHub:
+
 === "uv"
 
     ```bash
@@ -54,6 +56,10 @@ Python 3.12 or newer.
 - Initial queries for a year download the full published annual dataset (55 to 91 MB per year).
 - The `columns="minimal"` preset loads the core financial and classification fields, keeping memory usage low during interactive analysis.
 - Query parameters filter on years, providers, recipients, and pillars at load time. The `filters=` argument extends load-time filtering to sector, purpose, channel, modality, and three more dimensions. See [How to filter by sector](how-to/filter-by-sector.md).
+
+## Reproducibility, offline use, and cache
+
+The publisher overwrites each year's file, so runs on different days can read different vintages. `tossd-reader` caches each download under its HTTP ETag and writes a provenance record beside it. `get_provenance(df)` returns that record for a query result. `export()` writes a Parquet file with a manifest, and `verify_export()` and `load_export()` check the file against that manifest. `set_offline(True)` or the environment variable `TOSSD_READER_OFFLINE=1` restricts queries to cached years, and uncached years raise `TossdNetworkError`. `cache_info()` lists cached vintages, and `clear_cache()` removes superseded ones. See [Configuration, warnings, and errors](reference/configuration.md) and [Export](reference/export.md).
 
 ## Where to start
 

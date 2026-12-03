@@ -216,4 +216,4 @@ The exported file carries `year`, `usd_disbursement_deflated`, `n_providers`, an
 - [How to rank providers by disbursement](../how-to/rank-providers.md) covers `dimension=` for ranking recipients or sectors, and `include_aggregates=True` for when aggregate rows belong in the total.
 - [How to compare TOSSD totals across years](../how-to/compare-years.md) covers `cohort="all"`, which counts every reporting provider each year.
 - [Why TOSSD totals rise](../about/comparability.md) explains provider base expansion and sub-pillar adoption behind the structural breaks table.
-- [Build an extract someone else can reproduce](reproducible-extract.md) demonstrates how to package analytical datasets into parquet files with provenance manifests.
+- [Export](../reference/export.md) documents how to package analytical datasets into Parquet files with provenance manifests.

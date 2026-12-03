@@ -416,6 +416,6 @@ ValueError: Unknown lookup() dimension 'pillar'; expected one of provider, recip
 
 - [Verbs](verbs.md). Aggregation functions (`rank_entities`, `compare_years`, and others) built on `get_tossd()` output.
 - [How to look up codes and names](../how-to/look-up-codes.md). Browse or resolve any dimension's codes with `tossd_reader.codes`, then pass the result to `get_tossd`.
-- [Read the published columns unchanged](../how-to/read-published-columns.md). Compare `get_tossd_raw` with typed `get_tossd` outputs.
+- [`get_tossd_raw`](#tossd_reader.fetch.get_tossd_raw). Read the published columns unchanged, to compare with typed `get_tossd` outputs.
 - [Columns, presets, and units](columns.md). The full column surface, including `FORCED_COLUMNS`.
 - [Export](export.md). Write normalised parquet extracts with export manifests.

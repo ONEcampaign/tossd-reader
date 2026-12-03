@@ -210,6 +210,5 @@ All package exceptions inherit from `TossdReaderError`. Catching `TossdReaderErr
 
 ## Next
 
-- [Work offline and manage the cache](../how-to/work-offline.md). Cache refresh workflows and offline execution.
 - [Export](export.md). Parquet file generation and manifest provenance fields.
-- [About reproducibility and the cache](../about/reproducibility.md). Why vintages differ, and how provenance ties a result back to one.
+- [Reproducibility, offline use, and cache](../index.md#reproducibility-offline-use-and-cache). Why vintages differ, and how provenance ties a result back to one.
